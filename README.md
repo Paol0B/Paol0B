@@ -13,7 +13,7 @@ Senior software developer. I mostly write C#/.NET, Rust and Kotlin, plus some C 
 ## Projects
 
 - [AzureDevOps](https://github.com/Paol0B/AzureDevOps): pull requests, work items and pipelines inside JetBrains IDEs. 30k+ downloads on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/28889-azure-devops-integration). Kotlin.
-- [Argon2Sharp](https://github.com/Paol0B/Argon2Sharp): Argon2 (RFC 9106) for .NET with a Rust core. 15k+ downloads on [NuGet](https://www.nuget.org/packages/Argon2Sharp). C#, Rust.
+- [Argon2Sharp](https://github.com/Paol0B/Argon2Sharp): Argon2 (RFC 9106) for .NET with a Rust core. 23k+ downloads on [NuGet](https://www.nuget.org/packages/Argon2Sharp). C#, Rust.
 - [ha-sannce](https://github.com/Paol0B/ha-sannce) and [sannce-aio](https://github.com/Paol0B/sannce-aio): Home Assistant integration and asyncio library for SANNCE/Tiandy IP cameras, LAN only. Available in the [HACS](https://hacs.xyz) default store. Python.
 - [Rchat](https://github.com/Paol0B/Rchat): end-to-end encrypted terminal chat. Rust.
 - [zs](https://github.com/Paol0B/zs): fuzzy file search. Zig.
